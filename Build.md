@@ -9,7 +9,7 @@ Each 'station' is based on Pi Hardware.
 Many Options are available for Input and Output sound.
 
 ### Respeacker 2 Mic Hat 
-![PSeye](http://lijah.net/wp-content/uploads/2019/04/respeaker2michat.jpg)
+![Respeacker 2 Mic Hat](http://lijah.net/wp-content/uploads/2019/04/Respeacker2MicHat.png)
 The board is developed based on WM8960, a low power stereo codec. There are 2 microphones on both sides of the board for collecting sounds and it also provides 3 APA102 RGB LEDs, 1 User Button and 2 on-board Grove interfaces for expanding your applications. What is more, 3.5mm Audio Jack or JST 2.0 Speaker Out are both available for audio output.
 
 * 2 Microphones in Array
