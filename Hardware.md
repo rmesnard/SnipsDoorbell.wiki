@@ -28,8 +28,14 @@ Connected in USB 2.0. Don't need special drivers ( included in Debian )  This ca
 * 1 Camera
 Price : 10$
 
+## USB Sound Card
+![USB Sound Card](http://lijah.net/wp-content/uploads/2019/04/USSSoundCard.png)
+
+USB Sound card is also a cheap option. Depends of the quality of the microphone connected.
+Price : 5$
+
 ## Orange Pi Integrated Sound
-Many orange PI board integrate sound input and output. Need to be tested to know if the quality match for voice recognition. Orange Pi Zero could be a good choice for very small Items.
+Many orange PI board integrate sound input and output. Need to be tested to know if the quality is enought for voice recognition. Orange Pi Zero could be a good choice for very small Items.
 ![OrangePiPCPlus](http://lijah.net/wp-content/uploads/2019/04/opipcplus.png)
 ![OrangePiZero](http://lijah.net/wp-content/uploads/2019/04/opizero.png)
 ![OPi Zero Extension](http://lijah.net/wp-content/uploads/2019/04/pizero_extension.png)
